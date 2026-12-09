@@ -19,6 +19,6 @@
 
 ### Featured Project
 
-- **[`payflow-sdet`](https://github.com/marcofsneves/payflow-sdet)** — End-to-end C# (.NET 8) SDET reference architecture featuring a custom PIX payment provider mock with runtime fault injection (`503`/`504`/declines), fast **xUnit** REST API & idempotency tests, **NUnit + Playwright** E2E checkout tests with trace-on-failure, GitHub Actions CI quality gate, and a practical **Claude + MCP** QA workflow playbook.
+- **[`payflow-sdet`](https://github.com/marcofsneves/payflow-sdet)** — End-to-end C# (.NET 10 LTS) SDET reference architecture featuring a custom PIX payment provider mock with runtime fault injection (`503`/`504`/declines), fast **xUnit** REST API & idempotency tests, **NUnit + Playwright** E2E checkout tests with trace-on-failure, GitHub Actions CI quality gate, and a practical **Claude + MCP** QA workflow playbook.
 
 ---
