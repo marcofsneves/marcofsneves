@@ -12,18 +12,18 @@
 ### Core Engineering Stack
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="38" height="38" alt="C#" title="C#" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="38" height="38" alt=".NET 10" title=".NET 10" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="38" height="38" alt="Playwright" title="Playwright" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="38" height="38" alt="Selenium" title="Selenium" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" width="38" height="38" alt="Cypress" title="Cypress" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="38" height="38" alt="Postman" title="Postman" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="38" height="38" alt="Azure DevOps" title="Azure DevOps" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git" />
+  <img src="./assets/icons/csharp.svg" width="38" height="38" alt="C#" title="C#" />&nbsp;
+  <img src="./assets/icons/dotnet.svg" width="38" height="38" alt=".NET 10" title=".NET 10" />&nbsp;
+  <img src="./assets/icons/playwright.svg" width="38" height="38" alt="Playwright" title="Playwright" />&nbsp;
+  <img src="./assets/icons/selenium.svg" width="38" height="38" alt="Selenium" title="Selenium" />&nbsp;
+  <img src="./assets/icons/cypress.svg" width="38" height="38" alt="Cypress" title="Cypress" />&nbsp;
+  <img src="./assets/icons/javascript.svg" width="38" height="38" alt="JavaScript" title="JavaScript" />&nbsp;
+  <img src="./assets/icons/postman.svg" width="38" height="38" alt="Postman" title="Postman" />&nbsp;
+  <img src="./assets/icons/postgresql.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="./assets/icons/azuredevops.svg" width="38" height="38" alt="Azure DevOps" title="Azure DevOps" />&nbsp;
+  <img src="./assets/icons/githubactions.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions" />&nbsp;
+  <img src="./assets/icons/docker.svg" width="38" height="38" alt="Docker" title="Docker" />&nbsp;
+  <img src="./assets/icons/git.svg" width="38" height="38" alt="Git" title="Git" />
 </p>
 
 `xUnit` · `NUnit` · `FluentAssertions` · `REST API & Custom Service Mocking` · `JMeter` · `SQL Server` · `Claude AI (MCP)` · `GitHub Copilot`
@@ -32,6 +32,6 @@
 
 ### Featured Project
 
-[![PayFlow SDET](https://raw.githubusercontent.com/marcofsneves/payflow-sdet/main/assets/payflow-sdet-badge.svg)](https://github.com/marcofsneves/payflow-sdet)
+[![PayFlow SDET](./assets/payflow-sdet-badge.svg)](https://github.com/marcofsneves/payflow-sdet)
 
 End-to-end C# (`.NET 10 LTS`) SDET reference architecture featuring a custom PIX payment provider mock with runtime fault injection (`503`/`504`/declines), 18 fast **xUnit** REST API & idempotency tests, 6 **NUnit + Playwright** E2E portal tests (Merchant Login, PIX checkout & live transactions table) with trace-on-failure, GitHub Actions CI quality gate, and a practical **Claude + MCP** QA workflow playbook.
